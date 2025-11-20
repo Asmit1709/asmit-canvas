@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 240 20% 98%;
+    --foreground: 240 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 15%;
+
+    --primary: 250 70% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 80% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 20% 95%;
+    --muted-foreground: 240 10% 45%;
+
+    --accent: 270 60% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 20% 90%;
+    --input: 240 20% 90%;
+    --ring: 250 70% 60%;
+
+    --radius: 1.5rem;
+
+    /* Custom portfolio colors */
+    --purple: 250 70% 60%;
+    --blue: 220 80% 60%;
+    --gradient-start: 250 70% 60%;
+    --gradient-end: 220 80% 60%;
+    
+    /* Shadows */
+    --shadow-card: 0 4px 20px hsl(250 70% 60% / 0.1);
+    --shadow-hover: 0 8px 30px hsl(250 70% 60% / 0.2);
+    
+    /* Transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Black background */
+    --background: 0 0% 5%;
+    --foreground: 180 100% 90%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 180 100% 90%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 180 100% 90%;
+
+    /* Cyan primary */
+    --primary: 180 100% 50%;
+    --primary-foreground: 0 0% 5%;
+
+    /* Pink secondary */
+    --secondary: 330 100% 60%;
+    --secondary-foreground: 0 0% 5%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 180 50% 70%;
+
+    /* Neon accent */
+    --accent: 285 100% 65%;
+    --accent-foreground: 0 0% 5%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 180 100% 30%;
+    --input: 0 0% 15%;
+    --ring: 180 100% 50%;
+    
+    /* Custom portfolio colors for dark mode */
+    --purple: 285 100% 65%;
+    --blue: 180 100% 50%;
+    --gradient-start: 180 100% 50%;
+    --gradient-end: 330 100% 60%;
+    
+    /* Neon shadows */
+    --shadow-card: 0 4px 20px hsl(180 100% 50% / 0.3);
+    --shadow-hover: 0 8px 30px hsl(330 100% 60% / 0.4);
+    
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 180 100% 90%;
+    --sidebar-primary: 180 100% 50%;
+    --sidebar-primary-foreground: 0 0% 5%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 180 100% 90%;
+    --sidebar-border: 180 100% 30%;
+    --sidebar-ring: 180 100% 50%;
+  }
+}
+
+@layer base {
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
+
+
+
